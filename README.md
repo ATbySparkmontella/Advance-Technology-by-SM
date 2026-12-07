@@ -3,8 +3,8 @@ Zero User data collected
 Zero Device data collected 
 Zero advertizement
 
-There is no system account, no advertising network, no connection to any third-party API, and no telemetry or diagnostics.
-Everything the Apps do happens locally, on your device and ONLY on your device.
+There is no system accounts, no advertising network, no connection to any third-party API, and no telemetry or diagnostics.
+Everything the Apps do happens locally, on your device and ONLY on your device. That's Real Privacy!!!
 
 SimPlayer is a local music player and internet radio app for iOS.
 Here are the Privacy and support policies
